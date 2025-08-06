@@ -1,0 +1,49 @@
+Material "GreyMat" Diffuse (.5, .5, .5) 1
+Material "GrassMat" Diffuse (.188235, .454902, .45098) 1
+Material "DarkGrassMat" Diffuse (.088235, .254902, .25098) 1
+Material "LightGrassMat" Diffuse (.486275, .87451, .568627) 1
+Material "SkyMat" Diffuse (.670588, .839216, .980392) 1
+
+Material "RedMat" Diffuse (1, .5, .5) 1
+Material "GreenMat" Diffuse (.5, 1, .5) 1
+Material "BlueMat" Diffuse (.5, .5, 1) 1
+Material "BunnyMat" Diffuse (0.643137, .313725, 0.545098) 1
+Material "GlassMat" Refractive (0, 0, 0) 1.4
+Material "GlassMat1" Refractive (.670588, .839216, .980392) 1.4
+Material "MirrorMat" Reflective (0, 0, 0) 1
+
+PointLight "Light2" (-3.5, 3, 0.5) (.917647, .74902, .796078)
+PointLight "Light3" (-2, 4, 18) (.5, .5, .5)
+PointLight "Light6" (20, 3, 19) (.570588, .739216, .880392)
+PointLight "Light7" (0, -0.9, -10) (1, .858824, .576471)
+PointLight "Light8" (0.25, -0.2, 0) (0.25, .125, .125) 
+PointLight "Light9" (-4, -0.5, -7) (0.25, .125, .125) 
+
+ObjModel "Bunny" "tests/models/bunny.obj" (-1, -1, 2) .35 "BunnyMat"
+
+
+Plane "Floor" (0, -1, 0) (0, 1, 0) "GrassMat"
+Plane "Roof" (0, 5, 0) (0, -5, 0) "SkyMat"
+
+Plane "Horizon" (0, 0, 20) (0, 0, -20) "GreyMat"
+Plane "Horizon1" (0, 0, -20) (0, 0, 20) "GreyMat"
+
+
+Plane "SideHorizon" (100, 0, 0) (-100, 0, 0) "GreyMat"
+Plane "SideHorizon1" (-100, 0, 0) (100, 0, 0) "GreyMat"
+
+
+
+
+Sphere "MirrorSphere" (-0.15, 0.2, 2) 0.35 "MirrorMat"
+Sphere "GlassSphere" (0.25, -0.2, 1.5) 0.25 "GlassMat1"
+Sphere "GlassSphere1" (-2.8, 0.5, -1) 0.13 "GlassMat"
+Sphere "GlassSphere2" (1, 1, 3) 0.1 "GlassMat1"
+Sphere "GlassSphere3" (3, 0.3, 2) 0.13 "GlassMat"
+
+
+Sphere "GrassSphere" (-3, -1, 18) 4 "DarkGrassMat"
+Sphere "GrassSphere4" (30, -1, 18) 4 "DarkGrassMat"
+Sphere "GrassSphere1" (0, -1.1, 1) 0.2 "LightGrassMat"
+Sphere "GrassSphere2" (-1.3, -1.1, 4) 0.3 "GrassMat"
+Sphere "GrassSphere3" (3, -1.2, 7) 0.4 "LightGrassMat"
